@@ -13,7 +13,7 @@
 }
 
 .benefits__content .section-label {
-  color: #1eae43;
+  color: var(--color-accent);
 }
 
 .benefits__content h2 {
@@ -27,7 +27,7 @@
 }
 
 .benefits__content h2 span {
-  color: #1eae43;
+  color: var(--color-accent);
 }
 
 .benefits__description {
@@ -66,8 +66,8 @@
   justify-content: center;
 
   border-radius: 50%;
-  background: rgba(57, 231, 95, 0.15);
-  color: #1eae43;
+  background: rgba(8, 121, 209, 0.12);
+  color: var(--color-accent);
 }
 
 .benefits__button {
@@ -119,12 +119,12 @@
   background:
     radial-gradient(
       circle at center,
-      rgba(57, 231, 95, 0.15),
+      rgba(8, 121, 209, 0.12),
       transparent 55%
     ),
     linear-gradient(135deg, #142b40, #101d2b);
 
-  border: 1px solid rgba(57, 231, 95, 0.15);
+  border: 1px solid rgba(8, 121, 209, 0.12);
   box-shadow: var(--shadow-card);
 }
 
@@ -132,7 +132,7 @@
 .benefits__image-placeholder::after {
   content: "";
   position: absolute;
-  border: 1px solid rgba(57, 231, 95, 0.18);
+  border: 1px solid rgba(8, 121, 209, 0.18);
   border-radius: 50%;
 }
 
@@ -175,7 +175,7 @@
 }
 
 .benefits__floating-card > div {
-  color: #1eae43;
+  color: var(--color-accent);
 }
 
 .benefits__floating-card > span {
@@ -220,7 +220,7 @@
 
 .benefits__highlights svg {
   flex-shrink: 0;
-  color: #1eae43;
+  color: var(--color-accent);
 }
 
 /* Responsive */

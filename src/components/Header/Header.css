@@ -19,17 +19,19 @@
   gap: 2rem;
 }
 
-.header__logo {
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-  color: var(--color-text-light);
-  flex-shrink: 0;
-}
+  .header__logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
 
-.header__logo > svg {
-  color: var(--color-accent);
-}
+  .header__logo-image {
+    display: block;
+    width: 155px;
+    height: 58px;
+    object-fit: contain;
+    border-radius: 4px;
+  }
 
 .header__brand {
   display: flex;
@@ -97,8 +99,6 @@
 .header__cta--mobile {
   display: none;
 }
-
-/* Tablet and mobile */
 
 @media (max-width: 900px) {
   .header__navigation {

@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { ArrowRight, Menu, ShieldCheck, X } from "lucide-react";
 import "./Header.css";
+import logo from "../../assets/images/rlsmart-logo.png";
 
 const navigationItems = [
   { label: "Início", href: "#inicio" },
@@ -20,16 +21,15 @@ function Header() {
     <header className="header">
       <div className="header__container">
 
-        <a href="#inicio" className="header__logo" onClick={closeMenu}>
-          <ShieldCheck size={38} strokeWidth={1.8} />
 
-          <span className="header__brand">
-            <strong>
-              RL<span>Smart</span>
-            </strong>
-            <small>Soluções em Segurança</small>
-          </span>
+        <a href="#inicio" className="header__logo" onClick={closeMenu}>
+          <img
+            src={logo}
+            alt="RLSmart - CFTV e automação residencial"
+            className="header__logo-image"
+          />
         </a>
+
 
         <button
           className="header__menu-toggle"
