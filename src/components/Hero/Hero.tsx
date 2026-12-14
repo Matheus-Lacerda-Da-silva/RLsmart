@@ -5,7 +5,7 @@ import {
   CheckCircle2,
   ShieldCheck,
 } from "lucide-react";
-
+import heroCamera from "../../assets/images/hero-camera.jpg";
 import "./Hero.css";
 
 function Hero() {
@@ -67,17 +67,18 @@ function Hero() {
 
           <div className="hero__visual-glow" />
 
-          <div className="hero__camera-card">
-            <div className="hero__camera-icon">
-              <Camera size={110} strokeWidth={1.1} />
+            <div className="hero__camera-card">
+              <img
+                src={heroCamera}
+                alt="Câmera de segurança instalada em uma residência"
+                className="hero__camera-image"
+              />
+
+              <span className="hero__camera-label">
+                <span className="hero__status-dot" />
+                SISTEMA DE SEGURANÇA
+              </span>
             </div>
-
-            <span className="hero__camera-label">
-              <span className="hero__status-dot" />
-              SISTEMA DE SEGURANÇA
-            </span>
-          </div>
-
           <div className="hero__floating-card">
             <div className="hero__floating-icon">
               <ShieldCheck size={25} />

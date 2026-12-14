@@ -378,3 +378,42 @@
     font-size: 0.65rem;
   }
 }
+/* Hero camera image */
+
+.hero__camera-card {
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.hero__camera-card::before,
+.hero__camera-card::after {
+  display: none;
+}
+
+.hero__camera-image {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  display: block;
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.5s ease;
+}
+
+.hero__camera-card:hover .hero__camera-image {
+  transform: scale(1.04);
+}
+
+.hero__camera-label {
+  z-index: 2;
+
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-sm);
+
+  background: rgba(16, 29, 43, 0.85);
+  backdrop-filter: blur(8px);
+}
