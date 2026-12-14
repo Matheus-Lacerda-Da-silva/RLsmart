@@ -6,6 +6,7 @@ import {
   ShieldCheck,
   Wifi,
 } from "lucide-react";
+import aboutCamera from "../assets/images/about-camera.jpg";
 
 import "./About.css";
 
