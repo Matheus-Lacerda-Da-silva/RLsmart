@@ -1,6 +1,4 @@
 
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
-
 * {
   margin: 0;
   padding: 0;
@@ -63,9 +61,4 @@ ol {
     var(--container-width)
   );
   margin-inline: auto;
-}
-body,
-h1, h2, h3, h4, h5, h6,
-button, input, textarea {
-  font-family: 'Poppins', sans-serif;
 }

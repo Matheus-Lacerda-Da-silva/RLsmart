@@ -20,7 +20,6 @@
   object-position: right 30%;
 }
 
-/* Degradê que deixa o texto legível sobre a foto */
 .hero::after {
   content: "";
   position: absolute;
@@ -40,10 +39,9 @@
 }
 
 .hero__content {
-  max-width: 540px;
+  max-width: 660px;
 }
 
-/* Tracinho acima do título */
 .hero__content::before {
   content: "";
   display: block;
