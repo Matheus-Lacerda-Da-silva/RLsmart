@@ -1,8 +1,8 @@
 import { ArrowRight, CheckCircle2, MessageCircle } from "lucide-react";
 import heroCamera from "../../assets/images/hero-camera.png";
 import "./Hero.css";
+import { getWhatsAppUrl } from "../../utils/whatsapp";
 
-const WHATSAPP_URL = "https://wa.me/5519989588144";
 
 function Hero() {
   return (
@@ -27,7 +27,7 @@ function Hero() {
           </p>
 
           <a
-            href={WHATSAPP_URL}
+            href={getWhatsAppUrl()}
             className="hero__button"
             target="_blank"
             rel="noopener noreferrer"
