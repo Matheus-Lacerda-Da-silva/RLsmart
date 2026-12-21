@@ -1,10 +1,10 @@
 const PHONE = "+5519989588144";
 
 export type Service =
-  | "Instalação de câmeras"
-  | "Monitoramento remoto"
-  | "Configuração de equipamentos"
-  | "Manutenção e suporte";
+  | "Instalação de Câmeras"
+  | "Monitoramento Remoto"
+  | "Configuração de Equipamentos"
+  | "Manutenção e Suporte";
 
 export function getWhatsAppUrl(service?: Service): string {
   const message = service

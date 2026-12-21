@@ -1,39 +1,9 @@
-
-import {
-  Camera,
-  Monitor,
-  Settings,
-  Headset,
-} from "lucide-react";
-
+import { ArrowRight } from "lucide-react";
+import { services } from "../data/services";
+import { getWhatsAppUrl } from "../utils/whatsapp";
 import "./Services.css";
 
-const services = [
-  {
-    icon: Camera,
-    title: "Instalação de Câmeras",
-    description:
-      "Instalação de sistemas de monitoramento para residências, comércios e empresas.",
-  },
-  {
-    icon: Monitor,
-    title: "Monitoramento Remoto",
-    description:
-      "Acesso às imagens das câmeras diretamente pelo celular ou computador.",
-  },
-  {
-    icon: Settings,
-    title: "Configuração de Equipamentos",
-    description:
-      "Configuração de câmeras, gravadores DVR/NVR e aplicativos de monitoramento.",
-  },
-  {
-    icon: Headset,
-    title: "Manutenção e Suporte",
-    description:
-      "Auxílio técnico, manutenção e suporte para manter seu sistema funcionando.",
-  },
-];
+
 
 function Services() {
   return (
@@ -66,6 +36,15 @@ function Services() {
                 <h3>{service.title}</h3>
 
                 <p>{service.description}</p>
+                <a
+                  href={getWhatsAppUrl(service.title)}
+                  className="service-card__link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pedir orçamento
+                  <ArrowRight size={16} />
+                </a>
               </article>
             );
           })}

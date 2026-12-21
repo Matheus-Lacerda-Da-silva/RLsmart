@@ -126,3 +126,17 @@
     padding: 1.8rem 1.3rem;
   }
 }
+.service-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: var(--transition-default);
+}
+
+.service-card__link:hover {
+  gap: 0.8rem;
+}
