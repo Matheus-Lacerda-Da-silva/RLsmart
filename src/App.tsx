@@ -6,6 +6,7 @@ import Services from "./sections/Services";
 import About from "./sections/About";
 import Benefits from "./sections/Benefits";
 import Cta from "./sections/Cta";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   return (
@@ -16,8 +17,9 @@ function App() {
         <Hero />
         <Services />
         <About />
-        <Cta />
         <Benefits />
+        <Cta />
+        <Footer />
       </main>
     </>
   );
