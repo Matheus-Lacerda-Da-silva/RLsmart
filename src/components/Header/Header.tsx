@@ -1,26 +1,26 @@
-
-import { useState } from "react";
-import { ArrowRight, Menu, ShieldCheck, X } from "lucide-react";
-import "./Header.css";
+import { useEffect, useState } from "react";
+import { ArrowRight, Menu, X } from "lucide-react";
+import { navLinks } from "../../data/company";
 import logo from "../../assets/images/rlsmart-logo.png";
-
-const navigationItems = [
-  { label: "Início", href: "#inicio" },
-  { label: "Serviços", href: "#servicos" },
-  { label: "Sobre", href: "#sobre" },
-  { label: "Contato", href: "#contato" },
-];
+import "./Header.css";
 
 function Header() {
-  const [menuOpen, setMenuOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState<boolean>(false);
 
-  const closeMenu = () => setMenuOpen(false);
+  const closeMenu = (): void => setMenuOpen(false);
+
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent): void => {
+      if (event.key === "Escape") setMenuOpen(false);
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
 
   return (
     <header className="header">
       <div className="header__container">
-
-
         <a href="#inicio" className="header__logo" onClick={closeMenu}>
           <img
             src={logo}
@@ -29,13 +29,12 @@ function Header() {
           />
         </a>
 
-
         <button
           className="header__menu-toggle"
           type="button"
           aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
           aria-expanded={menuOpen}
-          onClick={() => setMenuOpen(!menuOpen)}
+          onClick={() => setMenuOpen((open) => !open)}
         >
           {menuOpen ? <X size={26} /> : <Menu size={26} />}
         </button>
@@ -46,14 +45,14 @@ function Header() {
           }`}
           aria-label="Navegação principal"
         >
-          {navigationItems.map((item) => (
+          {navLinks.map((link) => (
             <a
-              key={item.href}
-              href={item.href}
+              key={link.href}
+              href={link.href}
               className="header__link"
               onClick={closeMenu}
             >
-              {item.label}
+              {link.label}
             </a>
           ))}
 
@@ -71,7 +70,6 @@ function Header() {
           Solicite um orçamento
           <ArrowRight size={17} />
         </a>
-
       </div>
     </header>
   );

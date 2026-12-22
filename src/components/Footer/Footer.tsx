@@ -1,5 +1,5 @@
 import { Mail, MapPin, Phone } from "lucide-react";
-import { company, footerLinks } from "../../data/company";
+import { company, navLinks } from "../../data/company";
 import logo from "../../assets/images/rlsmart-logo.png";
 import "./Footer.css";
 
@@ -21,7 +21,7 @@ function Footer() {
           <nav className="footer__column" aria-label="Links rápidos">
             <h3>Links rápidos</h3>
             <ul>
-              {footerLinks.map((link) => (
+              {navLinks.map((link) => (
                 <li key={link.href}>
                   <a href={link.href}>{link.label}</a>
                 </li>

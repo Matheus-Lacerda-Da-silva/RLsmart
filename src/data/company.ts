@@ -12,12 +12,12 @@ export const company: Company = {
   location: "Campinas/SP e região",
 };
 
-export interface FooterLink {
+export interface navLink {
   label: string;
   href: string;
 }
 
-export const footerLinks: FooterLink[] = [
+export const navLinks: navLink[] = [
   { label: "Início", href: "#inicio" },
   { label: "Serviços", href: "#servicos" },
   { label: "Sobre", href: "#sobre" },
