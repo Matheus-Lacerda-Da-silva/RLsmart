@@ -101,14 +101,27 @@
   justify-content: center;
 }
 
-.benefits__image {
+.benefits__image-wrapper {
   width: 100%;
   max-width: 470px;
   height: 340px;
 
-  object-fit: cover;
+  overflow: hidden;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-card);
+}
+
+.benefits__image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.benefits__image-wrapper:hover .benefits__image {
+  transform: scale(1.05);
 }
 
 .benefits__floating-card {
@@ -177,7 +190,7 @@
   color: var(--color-accent);
 }
 
-/* Responsive */
+
 
 @media (max-width: 850px) {
   .benefits__container {

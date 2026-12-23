@@ -44,13 +44,14 @@ function Benefits() {
               Fale conosco
             </a>
           </div>
-
           <div className="benefits__visual">
-            <img
-              src={monitoringImage}
-              alt="Monitoramento das câmeras pelo celular"
-              className="benefits__image"
-            />
+            <div className="benefits__image-wrapper">
+              <img
+                src={monitoringImage}
+                alt="Monitoramento das câmeras pelo celular"
+                className="benefits__image"
+              />
+            </div>
 
             <div className="benefits__floating-card">
               <div>
