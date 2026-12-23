@@ -11,8 +11,6 @@
   gap: 5rem;
 }
 
-/* Visual */
-
 .about__visual {
   position: relative;
   min-height: 420px;
@@ -87,7 +85,6 @@
   font-size: 0.72rem;
 }
 
-/* Content */
 
 .about__content .section-label {
   color: var(--color-accent);
@@ -114,8 +111,6 @@
   font-size: 0.92rem;
   line-height: 1.8;
 }
-
-/* Specialties */
 
 .about__specialties {
   display: flex;

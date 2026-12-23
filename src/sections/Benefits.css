@@ -161,8 +161,6 @@
   font-size: 0.72rem;
 }
 
-/* Bottom highlights */
-
 .benefits__highlights {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -190,8 +188,6 @@
   color: var(--color-accent);
 }
 
-
-
 @media (max-width: 850px) {
   .benefits__container {
     gap: 2rem;
@@ -201,7 +197,7 @@
     min-height: 320px;
   }
 
-  .benefits__image {
+  .benefits__image-wrapper {
     height: 280px;
   }
 }
